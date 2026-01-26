@@ -428,7 +428,7 @@ container{
 }
 
 .SECcont3{
-background-image: url(/img/shauncarneiro.png);
+background-image: url(.../img/shauncarneiro.png);
 background-size: cover;
 width: 100vw;
 height: 100vh;
